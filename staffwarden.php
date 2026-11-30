@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       StaffWarden: Staff Activity Log for WooCommerce
- * Plugin URI:        https://github.com/hoseniqbal/staffwarden
+ * Plugin URI:        https://wardenplugins.com/plugins/staffwarden/
  * Description:       Records who changed prices, stock, orders, refunds, coupons, payment settings and user roles, with a clear timeline and refund emails.
  * Version:           1.0.0
  * Requires at least: 6.2
