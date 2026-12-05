@@ -35,7 +35,7 @@ Automatic changes, like stock going down after a sale, are left out, so the time
 
 = Privacy =
 
-StaffWarden stores staff user IDs and the changed values. It does not store customer details or secret keys. No external requests.
+StaffWarden stores staff user IDs and the changed values. It does not store customer details or secret keys. No requests to outside services. Alert emails go only to the address you choose in the settings (the site admin email by default), sent with your site's own email setup. Nothing is sent to any other service.
 
 == Installation ==
 
